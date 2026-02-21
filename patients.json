@@ -1,0 +1,1 @@
+{"P001": {"name": "Rahul", "age": 49, "city": "Hyderabad", "issue": "Gastro", "weight": 70, "height": 5.8, "gender": "male"}, "P002": {"name": "keshav", "age": 58, "city": "Andaman", "issue": "bp", "weight": 50, "height": 5.2, "gender": "Female"}, "P003": {"name": "chandan", "age": 1, "gender": "male", "city": "string", "issue": "string", "height": 1.0, "weight": 1.0}}
